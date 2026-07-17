@@ -1,0 +1,25 @@
+{
+    "status": "Catalogado",
+    "nivel": "BÁSICO",
+    "riesgo": "Bajo",
+    "grupos": [
+        "CORE",
+        "WORKOUT",
+        "CALISTENIA"
+    ],
+    "objetivos": [
+        "Calistenia",
+        "Workout"
+    ],
+    "poblacion": [
+        "Hombre",
+        "Mujer",
+        "Niño/a"
+    ],
+    "rehabilitacion": {
+        "is_rehab": false,
+        "zona": "ABDOMINAL",
+        "tipo_mecanico": "Concéntrico"
+    },
+    "biomecanica": "SEPARAR UN POCO LAS ESCAPULAS DEL SUELO"
+}
